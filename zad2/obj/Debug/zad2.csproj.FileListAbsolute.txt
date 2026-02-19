@@ -1,0 +1,7 @@
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\bin\Debug\zad2.exe.config
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\bin\Debug\zad2.exe
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\bin\Debug\zad2.pdb
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\obj\Debug\zad2.csproj.AssemblyReference.cache
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\obj\Debug\zad2.csproj.CoreCompileInputs.cache
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\obj\Debug\zad2.exe
+D:\school\Djeni 10a\Programirane\zad26.09\zad2\obj\Debug\zad2.pdb
