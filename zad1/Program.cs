@@ -12,8 +12,8 @@ namespace zad1
         {
             Console.WriteLine("Enter an array of nums: ");
             int[] nums = Console.ReadLine().Split(' ').Select(int.Parse).ToArray();
-
-            Console.WriteLine("Enter the number you are searching for: ");
+            Console.WriteLine();
+            Console.Write("Enter the number you are searching for: ");
             int number = int.Parse(Console.ReadLine());
 
             bool found = false;
@@ -26,7 +26,7 @@ namespace zad1
                     break;
                 }
             }
-
+            Console.WriteLine("===================================================================");
             if (found == true)
             {
                 Console.WriteLine($"{number} Exists in the List");

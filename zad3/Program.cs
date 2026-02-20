@@ -13,7 +13,8 @@ namespace zad3
             Console.WriteLine("Enter an array of nums:");
             int[] nums = Console.ReadLine().Split().Select(int.Parse).ToArray();
 
-            Console.WriteLine("Enter the number you are looking for: ");
+            Console.WriteLine("====================================================");
+            Console.Write("Enter the number you are looking for: ");
             int number = int.Parse(Console.ReadLine());
 
             int left = 0;

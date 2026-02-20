@@ -7,15 +7,15 @@
       "RelativeMoniker": "D:0:0:{0CD7DFF9-2606-49E3-8048-F6ACFAD87E06}|zad4\\zad4.csproj|solutionrelative:zad4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66AB1945-054F-4808-8C52-57C1BEBB67D6}|zad2\\zad2.csproj|d:\\school\\djeni 10a\\programirane\\zad26.09\\zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66AB1945-054F-4808-8C52-57C1BEBB67D6}|zad2\\zad2.csproj|solutionrelative:zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61DF1F53-94E5-4466-BAE1-5BCF391F73BD}|zad3\\zad3.csproj|d:\\school\\djeni 10a\\programirane\\zad26.09\\zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{61DF1F53-94E5-4466-BAE1-5BCF391F73BD}|zad3\\zad3.csproj|D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61DF1F53-94E5-4466-BAE1-5BCF391F73BD}|zad3\\zad3.csproj|solutionrelative:zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{900EC82E-DE7F-4CCC-B5B7-FF651A8FC01A}|zad1\\zad1.csproj|d:\\school\\djeni 10a\\programirane\\zad26.09\\zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{66AB1945-054F-4808-8C52-57C1BEBB67D6}|zad2\\zad2.csproj|D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66AB1945-054F-4808-8C52-57C1BEBB67D6}|zad2\\zad2.csproj|solutionrelative:zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900EC82E-DE7F-4CCC-B5B7-FF651A8FC01A}|zad1\\zad1.csproj|D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{900EC82E-DE7F-4CCC-B5B7-FF651A8FC01A}|zad1\\zad1.csproj|solutionrelative:zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -36,33 +36,33 @@
               "RelativeDocumentMoniker": "zad4\\Program.cs",
               "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad4\\Program.cs",
               "RelativeToolTip": "zad4\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T22:43:34.447Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad3\\Program.cs",
               "RelativeDocumentMoniker": "zad3\\Program.cs",
               "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad3\\Program.cs",
               "RelativeToolTip": "zad3\\Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwA0AAABQAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T22:40:29.873Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad2\\Program.cs",
               "RelativeDocumentMoniker": "zad2\\Program.cs",
               "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad2\\Program.cs",
               "RelativeToolTip": "zad2\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCgAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCYAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T22:35:29.868Z",
               "EditorCaption": ""
@@ -75,7 +75,7 @@
               "RelativeDocumentMoniker": "zad1\\Program.cs",
               "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\zad26.09\\zad1\\Program.cs",
               "RelativeToolTip": "zad1\\Program.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCYAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAABiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T22:31:26.788Z",
               "EditorCaption": ""

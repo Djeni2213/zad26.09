@@ -10,12 +10,12 @@ namespace zad4
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Enter a list of nums");
+            Console.WriteLine("Enter a list of nums: ");
             List<int> nums = Console.ReadLine().Split().Select(int.Parse).ToList();
 
             if (nums == null)
             {
-                Console.WriteLine("Sum=0; Average=0.00");
+                Console.WriteLine("Sum = 0; Average = 0.00");
                 return;
             }
 
@@ -25,8 +25,8 @@ namespace zad4
                 sum += num;
             }
             double avg = (double)sum / nums.Count;
-
-            Console.WriteLine($"Sum={sum}; Average={avg:F2}");
+            Console.WriteLine("=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=.=");
+            Console.WriteLine($"Sum = {sum}; Average = {avg:F2}");
 
             //Сложност: O(n)
         }

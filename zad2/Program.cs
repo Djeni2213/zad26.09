@@ -13,7 +13,8 @@ namespace zad2
             Console.WriteLine("Enter an array of nums:");
             int[] nums = Console.ReadLine().Split().Select(int.Parse).ToArray();
 
-            Console.WriteLine("Enter the num you want to put in");
+            Console.WriteLine("==============================================================");
+            Console.Write("Enter the number you want to put in:");
             int number = int.Parse(Console.ReadLine());
 
             int index = 0;
@@ -35,6 +36,7 @@ namespace zad2
                 result[i + 1] = nums[i];
             }
 
+            Console.WriteLine("-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-");
             Console.WriteLine("The array with the new num inserted:");
             Console.WriteLine(string.Join(" ", result));
 
